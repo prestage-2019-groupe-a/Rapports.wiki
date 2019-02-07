@@ -13,3 +13,4 @@ Liste des liens pour les rapports et autres :
 * [Rapport final](https://www.overleaf.com/1592999594btsddycybsck)
 * [Timesheet]https://ephec-my.sharepoint.com/:x:/g/personal/he201455_students_ephec_be/EZGHUykKoEJHm62IDsaai80BkK_A4pdRPkEHuiBxRjRw4A?e=1PThTc)
 * [Trello](https://trello.com/educon11)
+* [Powerpoint]https://docs.google.com/presentation/d/1gliSYHoN2nsNZLRGVacPTbz5pem50UacZviZ6cjdh2A/edit?usp=sharing
